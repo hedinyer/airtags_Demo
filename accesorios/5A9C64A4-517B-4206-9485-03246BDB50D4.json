@@ -1,0 +1,15 @@
+{
+  "type": "accessory",
+  "master_key": "c2f6e21b2097a8fa58906e05eb6581a39857b0c34edf4994d37d4214",
+  "skn": "eeac73f535f137593bbbd84f43424e4360942ada04a1999a7f8a1f98720fd51f",
+  "sks": "379449c4cb1429b79b34170dea6492871dd42a8f1e79b13e203b2bc62ed71b7d",
+  "paired_at": "2026-12-15T15:02:47.306864+00:00",
+  "name": "Heylen’s MacBook Air",
+  "model": "MacBookAir10,1",
+  "identifier": "5A9C64A4-517B-4206-9485-03246BDB50D4",
+  "alignment_date": "2026-12-15T15:02:47.306864+00:00",
+  "alignment_index": 0,
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

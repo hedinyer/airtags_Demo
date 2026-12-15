@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "0fb01b3a8827e2e17a34d5fa981d2ac6618262292442c502f4f3bbe1",
+  "skn": "1e5f1d2ad3537470ccb11b7472b37d60fad6cf89fb56ccf5125dc222d72bf71f",
+  "sks": "33b9ade7df38d09b11fb4183516cabe2dc7fb35b65cba78c8f4d113ab4614d85",
+  "paired_at": "2026-11-10T19:42:44.364539+00:00",
+  "name": "SFT40I",
+  "model": "empty",
+  "identifier": "0C2830E3-D719-4A5B-857C-EA6D1473065A",
+  "alignment_date": "2026-11-10T19:42:44.413954+00:00",
+  "alignment_index": 1,
+  "serial": "HGTQQ7TAP0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

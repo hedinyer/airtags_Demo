@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "0568cfa8daa3adf17c16e530182ef58f3e1863780802cfb50f7e7fd2",
+  "skn": "c7dd4df7478cb92c551539f7db6360aac0b4ea8b4a9b69a9a8fa2e18ba0b399d",
+  "sks": "40c3945b38a7f78337f7a2d7be3309ca027f71ab44423f3b106a85616cdc0b91",
+  "paired_at": "2026-10-20T22:05:48.095365+00:00",
+  "name": "QHF15I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "A9C9A424-8D97-400A-A2B6-A65D1035E4C4",
+  "alignment_date": "2026-11-09T15:02:10+00:00",
+  "alignment_index": 1893,
+  "serial": "GJQG17G6PG",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

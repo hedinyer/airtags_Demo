@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "71b4bda26f922413c0c634a5cee9b5ee2489e89a395233c63b8e5951",
+  "skn": "cea3d5bf14bf92153299c701e38fbc1dbccb71b8f7159f686be66fbe69bcf72e",
+  "sks": "965cbd587f6562e411ae5b0117ccdab95a4249119f55f652654740eb17039414",
+  "paired_at": "2026-11-10T19:48:35.368428+00:00",
+  "name": "SFT27I",
+  "model": "empty",
+  "identifier": "10E27660-8194-47C2-870B-DDDAC0424E9B",
+  "alignment_date": "2026-11-10T19:48:35.406004+00:00",
+  "alignment_index": 1,
+  "serial": "JFXQC634P0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

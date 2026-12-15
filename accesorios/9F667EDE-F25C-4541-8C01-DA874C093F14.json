@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "8cb249a593fe8268dc014c12e851f76dd5847aafc2ef4a5b0f885d30",
+  "skn": "29c1301b6da12c31808ef3d5d7d390dd58e0e61249d7fe7335f3362d84d811aa",
+  "sks": "bba96ce9221dac447bb17ac35108ad3bd39737ae039c2b29846003a570c76047",
+  "paired_at": "2026-11-09T16:26:41.684969+00:00",
+  "name": "SFT30I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "9F667EDE-F25C-4541-8C01-DA874C093F14",
+  "alignment_date": "2026-11-09T17:38:33.303000+00:00",
+  "alignment_index": 5,
+  "serial": "LH3YHY26CL",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

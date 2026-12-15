@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "fdade0a02b1fb116e10a6ed5202f12904ecbfe7e98649e8a51863ce8",
+  "skn": "1681a69addf0cff6a82830fb525a79e0798e83aa21a5ad1b9b51d7452df3272a",
+  "sks": "efef3b365f5ddf4f87469137e0329e682a947c1fa007d1b03a37c09b8eb53733",
+  "paired_at": "2026-11-10T19:45:06.273240+00:00",
+  "name": "SFT31I",
+  "model": "empty",
+  "identifier": "29AB66CE-1429-457F-A200-31BDF9D28641",
+  "alignment_date": "2026-11-10T19:45:06.319327+00:00",
+  "alignment_index": 1,
+  "serial": "HGTQQ43NP0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

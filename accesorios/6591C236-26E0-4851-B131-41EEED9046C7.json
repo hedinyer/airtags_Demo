@@ -1,0 +1,15 @@
+{
+  "type": "accessory",
+  "master_key": "3187a076d33501db8bed720fb59d300e3357e5c5d67836d650769dfd",
+  "skn": "a1f7a6861e055bcaccc3532d7d2b7f4f7ba51e13ad673058203ee1840db8cc0d",
+  "sks": "cfe6b8ab6ec9ae9d28ed1bc5a30a5ccc83aa130575d8b85f83339586698f9d85",
+  "paired_at": "2026-10-19T18:57:54.402666+00:00",
+  "name": "iPhone",
+  "model": "iPhone12,1",
+  "identifier": "6591C236-26E0-4851-B131-41EEED9046C7",
+  "alignment_date": "2026-10-19T18:57:54.402666+00:00",
+  "alignment_index": 0,
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

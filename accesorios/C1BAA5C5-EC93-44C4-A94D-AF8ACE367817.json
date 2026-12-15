@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "2d4c196fa943ca00ec93857013e46d2a50d5d10a2094c6b1ec9c20b6",
+  "skn": "9b640c9b9e50fcd5ee90b967a75eb9211c43632fcb59aebfa62c1873749b97ce",
+  "sks": "14fa8a2bf3271cfafd5bcc7d119ae28dd3988922bb0fe2feebc48d0a1cf11643",
+  "paired_at": "2026-11-09T19:00:23.072556+00:00",
+  "name": "SFT32I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "C1BAA5C5-EC93-44C4-A94D-AF8ACE367817",
+  "alignment_date": "2026-11-09T19:00:23.073642+00:00",
+  "alignment_index": 1,
+  "serial": "KF0J2DK4VG",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

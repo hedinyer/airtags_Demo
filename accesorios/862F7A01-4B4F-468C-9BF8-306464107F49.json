@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "8d181ec4a9bbde1de61b08a23d3135bc6e274a0cf63cb1f996c74f28",
+  "skn": "c8d6ef2d2878aa773c0bb870746cc4d9c728b8bef93e81e66fb9683cd54ebeb5",
+  "sks": "44acedf993e197c0d4e3d4da3c4c20d5fe67227927fa90585e8f0681930ca255",
+  "paired_at": "2026-11-10T19:45:40.015298+00:00",
+  "name": "SFT33I",
+  "model": "empty",
+  "identifier": "862F7A01-4B4F-468C-9BF8-306464107F49",
+  "alignment_date": "2026-11-10T19:45:40.049969+00:00",
+  "alignment_index": 1,
+  "serial": "HW3QPTWPP0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

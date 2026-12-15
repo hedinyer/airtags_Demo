@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "8fa012b47723d54b0086a14d712591cfba38cc23a19483cd6afbf52e",
+  "skn": "541d3f6199c5174a3311bc3664134ee13c16292146e7c1d8bbf8025f54f5fd07",
+  "sks": "7c67e3c62c5322c3432abf84b3a5b6aaf751f120b112f6b6ac032183a6e5c69b",
+  "paired_at": "2026-09-22T21:19:32.050481+00:00",
+  "name": "OEM03I",
+  "model": "",
+  "identifier": "54E4F450-E500-44B1-AA78-ED175DBE37F1",
+  "alignment_date": "2026-09-22T21:19:33.033183+00:00",
+  "alignment_index": 1,
+  "serial": "HGMQMKD4P0GV",
+  "icloud_account": "solucionsoluciones2@icloud.com",
+  "imported_at": "2026-12-15T15:59:38.877647+00:00",
+  "first_imported_at": "2026-12-15T15:59:38.877647+00:00"
+}

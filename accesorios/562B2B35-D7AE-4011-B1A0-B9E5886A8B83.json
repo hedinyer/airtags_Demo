@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "3e7b2d5c5a03d904a9e163e5ed7c97c82ebb2e7c151d582e7c3200d5",
+  "skn": "06b46d2e9676607c12c845bff3f321e74cf14d125dc439450ea845b9587afd6d",
+  "sks": "808c190096b870b7207431e9c8dcc3e0dc7c837d6ff9b2776b2c46971ba7c22b",
+  "paired_at": "2026-11-10T19:46:09.624847+00:00",
+  "name": "SFT62H",
+  "model": "empty",
+  "identifier": "562B2B35-D7AE-4011-B1A0-B9E5886A8B83",
+  "alignment_date": "2026-11-10T19:46:09.661708+00:00",
+  "alignment_index": 1,
+  "serial": "HW3QPTNUP0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

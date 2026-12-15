@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "5957c9d1283cf82a341fec9f2e59803c6db9c19d7d73a6d913d787f5",
+  "skn": "e2a790a75d96fa20f5a3e6dae4f71841a7aa86a28dcff302213137b9ab3cf640",
+  "sks": "94fe5ac9b4c21f28301944be652f5a72df729184a3fcf2aaf934a61de44370c6",
+  "paired_at": "2026-09-22T20:49:05.774410+00:00",
+  "name": "OEM05I",
+  "model": "",
+  "identifier": "BFCE33BF-9048-40DB-86D3-CD8790C06E8A",
+  "alignment_date": "2026-09-22T20:49:06.691341+00:00",
+  "alignment_index": 1,
+  "serial": "HGNQ2YXBP0GV",
+  "icloud_account": "solucionsoluciones2@icloud.com",
+  "imported_at": "2026-12-15T15:59:38.877647+00:00",
+  "first_imported_at": "2026-12-15T15:59:38.877647+00:00"
+}

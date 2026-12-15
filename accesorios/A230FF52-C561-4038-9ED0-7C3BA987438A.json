@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "f85925164d928ac6b660a85725f8ec95d7e549934ad22aaf5382c910",
+  "skn": "cb785bb56e9693c5dcb8f5f76b2cf3ea746edb8a43f00015637af6b4cd4237a2",
+  "sks": "efb592296e609eb4deb3cbdab49bf3914e17240ea84af46e51770c804797d38d",
+  "paired_at": "2026-11-09T16:29:46.299874+00:00",
+  "name": "SFT44I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "A230FF52-C561-4038-9ED0-7C3BA987438A",
+  "alignment_date": "2026-11-09T17:38:33.299000+00:00",
+  "alignment_index": 5,
+  "serial": "FYKD9TJV46",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

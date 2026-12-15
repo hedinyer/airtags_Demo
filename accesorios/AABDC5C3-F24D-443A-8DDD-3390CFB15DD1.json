@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "d8ea465501781d7727f43640d8011739a4ff22fe7e59e96f30413c8a",
+  "skn": "0ebb5f9de9ceb5efc8b1b9561122c77b1dd0e47862d330b9e2dc0905a283963e",
+  "sks": "a78f6c51f9eaad0e9cb90eaea1e0515f2685e8504e397cd10d563e1d9c41d4b0",
+  "paired_at": "2026-11-09T18:56:18.991980+00:00",
+  "name": "SFT46I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "AABDC5C3-F24D-443A-8DDD-3390CFB15DD1",
+  "alignment_date": "2026-11-09T18:56:18.994044+00:00",
+  "alignment_index": 1,
+  "serial": "GWX61DLH94",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}

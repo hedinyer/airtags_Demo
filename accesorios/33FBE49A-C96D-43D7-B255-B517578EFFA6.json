@@ -1,0 +1,16 @@
+{
+  "type": "accessory",
+  "master_key": "b5a8384ec783fa0c4b4f94b9b7fed130a2396d5bb577b49f0d95681e",
+  "skn": "fedfd31f9b4df985b20b9315b4cadf2f0875cf99fd6803b670ccd9dbea67bee9",
+  "sks": "802813f284d8674c7abaccfc74e885b2949750537eaa58811db1ed9bb0c22643",
+  "paired_at": "2026-11-10T19:46:47.629383+00:00",
+  "name": "SFT28I",
+  "model": "empty",
+  "identifier": "33FBE49A-C96D-43D7-B255-B517578EFFA6",
+  "alignment_date": "2026-11-10T19:46:47.677689+00:00",
+  "alignment_index": 1,
+  "serial": "HW3QPTRHP0GV",
+  "icloud_account": "solucionespinilla888@icloud.com",
+  "imported_at": "2026-12-15T15:05:15.769152+00:00",
+  "first_imported_at": "2026-12-15T15:05:15.769152+00:00"
+}
