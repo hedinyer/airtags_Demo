@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "df7a14b6b3227ec236e99d0f90277bba694e123ab22a880bf31fce8a",
+  "skn": "0569c396533a571edc524b7ecbf457dd7617769f05b937f527519d343645655c",
+  "sks": "b7b21e142ad67a244a3bae5cd32a7e907a5d3f3703709142046669b04ae31844",
+  "paired_at": "2026-08-31T21:19:36+00:00",
+  "name": "HAM90I",
+  "model": "empty",
+  "identifier": "75F411E0-2D54-4E9E-A1F1-A6EA0CEF0BCD",
+  "alignment_date": "2026-08-31T21:19:36+00:00",
+  "alignment_index": 1,
+  "serial": "HGPQNVNFP0GV",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

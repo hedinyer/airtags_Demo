@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "aa422ab4d454455bd456b341bbea0e61a2936b15de1b34e8ad5a56a1",
+  "skn": "0af45ca044b5b1375d19d494513e05bb01f1c6a2152e596c3ba86aa683824368",
+  "sks": "8e000759c16b59e22748038df1d57b9cb3a4783a328e93f851ae2cc7df446ac3",
+  "paired_at": "2026-09-11T19:47:28+00:00",
+  "name": "NBE40I",
+  "model": "empty",
+  "identifier": "F28F8A5F-AC20-4759-B396-001F0AF6D381",
+  "alignment_date": "2026-09-11T19:47:28+00:00",
+  "alignment_index": 1,
+  "serial": "HGDPXMAVP0GV",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

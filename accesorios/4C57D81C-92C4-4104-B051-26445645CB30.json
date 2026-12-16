@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "e18f3c613e5de68078c58de03d1d2c08b82962bf802f3da903cee8e7",
+  "skn": "96b0bae4931b0c1776d4116325498ed81a0340700562617d537a10e74e994d56",
+  "sks": "74bc840a960cfaf3bca64d42061d9528883a9c25991f6e909524a59ba2ee9b90",
+  "paired_at": "2026-07-03T17:30:30+00:00",
+  "name": "TSQ35H",
+  "model": "empty",
+  "identifier": "4C57D81C-92C4-4104-B051-26445645CB30",
+  "alignment_date": "2026-07-25T20:42:00+00:00",
+  "alignment_index": 2125,
+  "serial": "HGQQW4JUP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

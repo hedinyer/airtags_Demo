@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "42da6e6a6faa65e3c8708040643ccf2b49366046a133b714ca072b0f",
+  "skn": "ce90203dece0fa9f986fb8b527ae289d1b2f60ca105f55dbdaf6794478534395",
+  "sks": "898be03601ab7fb4307daf5874d41648abf58130216a72d2f02aa29cf388bd08",
+  "paired_at": "2026-07-20T17:41:08+00:00",
+  "name": "DKD14I",
+  "model": "empty",
+  "identifier": "30DF8298-08B0-4A89-9360-D99A10B4B16A",
+  "alignment_date": "2026-09-07T16:25:50+00:00",
+  "alignment_index": 4660,
+  "serial": "J01QV2ALP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

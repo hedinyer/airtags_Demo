@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "b6580d764a3d35bf948ee701b6d7fbbe89b5bdccc1dd83466382a124",
+  "skn": "65d75eeed4f889a47d4b439dabfc59592bb48cf835779f66c12374da251ebd7d",
+  "sks": "eb4295c75705c069c19933ded576f4a59fc6ac77ba9c98e7a0ab99d2cf6f0b75",
+  "paired_at": "2026-07-01T16:17:49+00:00",
+  "name": "DJX80I",
+  "model": "empty",
+  "identifier": "75A2AC0B-549E-45C3-92C3-F66A0068C4E8",
+  "alignment_date": "2026-09-07T02:40:20+00:00",
+  "alignment_index": 6474,
+  "serial": "HGRQWNV9P0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

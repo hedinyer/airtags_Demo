@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "29e1e166936c39b2c28951b52b9b197e6998dae59e06b7ee3a5b7fdc",
+  "skn": "b353b7f2d71ce6fe81335bfe2fdec6ec439178580326f238eabee5876ad11981",
+  "sks": "0569cae27824c8ab6e7970cdef08df488b62c7a1e2ff03bb1ced83da462c9dd9",
+  "paired_at": "2026-11-11T18:02:39+00:00",
+  "name": "QJC20I",
+  "model": "empty",
+  "identifier": "6E940D63-9A45-46F3-8AD5-66B130ED5007",
+  "alignment_date": "2026-11-17T21:27:10+00:00",
+  "alignment_index": 590,
+  "serial": "HGTQQ3JAP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

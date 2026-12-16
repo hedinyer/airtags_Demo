@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "a2f3ae8d06774f51ace700b219b2f5b95e4b324dda57e952539b183e",
+  "skn": "ebdb8ab6c8476272cdea18823760c2670011db6ba2066ce1ecb4cc0265ede008",
+  "sks": "0c948f46db3d5fe7221eed2ca0d4aeaea4db3fc7f7a4ae2fdc92f87327dd25ab",
+  "paired_at": "2026-10-14T15:02:08+00:00",
+  "name": "QJH28I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "0038F8BB-9140-4B2F-A8F6-528E60345AF5",
+  "alignment_date": "2026-11-11T17:28:20+00:00",
+  "alignment_index": 2698,
+  "serial": "JX5M9XG9K6",
+  "emoji": "🛵",
+  "icloud_account": "berabogota@icloud.com",
+  "imported_at": "2026-12-16T14:48:15.272441+00:00",
+  "source": "OpenTagViewer_export_20261216_094744.zip",
+  "first_imported_at": "2026-12-16T14:48:15.272441+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "50d452ae1b5c7d738c333317d12bbc3337a0b6370260227764083c13",
+  "skn": "8781836bef8e4edd4804382aefd1ec99bf2575f39afd806b5a34f8e541f15e4d",
+  "sks": "3fc96f6a0d69e0ee5e9ff07b6fc2965a3aa817d07e8f47a5e07e8c387193dff2",
+  "paired_at": "2026-09-14T18:37:19+00:00",
+  "name": "KFU13I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "3D418E62-01D5-4154-8ED2-62C0E6C0B5B0",
+  "alignment_date": "2026-09-14T18:37:19+00:00",
+  "alignment_index": 1,
+  "serial": "L67FLVFV2W",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

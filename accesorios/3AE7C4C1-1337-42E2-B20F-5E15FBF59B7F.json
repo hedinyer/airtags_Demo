@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "8c3d315d75a6bde94b35287c1a1ad82b2e520322a0ae5213b1a13730",
+  "skn": "a5d58693f9963de58bd7c2f5c470bf5a76f61852346528a2e5de2eda816be7df",
+  "sks": "8f65335ce68ca01ee5bfa5327d4f53f93e6e7d5c3147e363d9a35cc8dd6cf3dd",
+  "paired_at": "2026-12-15T16:40:13+00:00",
+  "name": "TGY01I",
+  "model": "empty",
+  "identifier": "3AE7C4C1-1337-42E2-B20F-5E15FBF59B7F",
+  "alignment_date": "2026-12-15T16:40:14+00:00",
+  "alignment_index": 1,
+  "serial": "HGCQX3GSP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

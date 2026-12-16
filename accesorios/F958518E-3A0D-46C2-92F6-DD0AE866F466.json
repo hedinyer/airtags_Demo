@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "638a9e9084aba62efb300065543f1ed4d0be094c4a2539b223db17f5",
+  "skn": "e63885581637f850d5a618b921a8a1f96adee2c7b6c804de1cf6ba3e529318be",
+  "sks": "b93be1da240e83e5ad8adc123fce415a85cdc904bdacd8018512ab9aedc13345",
+  "paired_at": "2026-10-19T16:14:16+00:00",
+  "name": "NCO84I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "F958518E-3A0D-46C2-92F6-DD0AE866F466",
+  "alignment_date": "2026-11-11T17:18:40+00:00",
+  "alignment_index": 2213,
+  "serial": "F9GYJ1K3PP",
+  "emoji": "🛵",
+  "icloud_account": "berabogota@icloud.com",
+  "imported_at": "2026-12-16T14:48:15.272441+00:00",
+  "source": "OpenTagViewer_export_20261216_094744.zip",
+  "first_imported_at": "2026-12-16T14:48:15.272441+00:00"
+}

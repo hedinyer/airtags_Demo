@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "6eba9904b9c9c26e400ebb0f9965ea4d415dee5d7d4ffafacfc0bb41",
+  "skn": "11bccfd47fd0a8369e3f6366d95aeaceb940b5b83e38eabcc8120ac86876e357",
+  "sks": "86423dc8e1b25b751e1165da94d62b3664958d126ea1e604476c714b9691d2c5",
+  "paired_at": "2026-08-31T23:40:50+00:00",
+  "name": "OCM45I",
+  "model": "empty",
+  "identifier": "361F073E-B575-4C9B-947D-ACF51569CAB5",
+  "alignment_date": "2026-08-31T23:40:50+00:00",
+  "alignment_index": 1,
+  "serial": "HW4QN7STP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

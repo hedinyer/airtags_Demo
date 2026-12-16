@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "c66bb2a27ae6d867eb5150699ea2c87395f4dde6376047d7e876d31c",
+  "skn": "2e7077d75897f1b6eea91d47eedab217356a0cdb6478a389e17a4dbeb778c90c",
+  "sks": "8fb8dee940c89f285465306b66f60557de77200d75b66d6cbd8469a15ddba145",
+  "paired_at": "2026-08-31T23:45:03+00:00",
+  "name": "OCM55I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "F936BB7C-2147-4737-BB42-16822564387C",
+  "alignment_date": "2026-08-31T23:45:03+00:00",
+  "alignment_index": 1,
+  "serial": "F99YD0QV0G",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "40faca36efd0ef36d1764b1c6bf71f3467be446cdc2a2dbb23dd681d",
+  "skn": "c78c488e7b6e6eedd0959fe05128b31b0dc7f0a9e62b407f432087eed3a150de",
+  "sks": "8ed1436f58e96060b591783c2e1316719171e0fc251fbce790b6c102b12f9968",
+  "paired_at": "2026-07-01T16:12:44+00:00",
+  "name": "DJX75I",
+  "model": "empty",
+  "identifier": "ED3D2DA8-D6EB-4BD9-B463-3A415BE2144A",
+  "alignment_date": "2026-09-07T16:30:50+00:00",
+  "alignment_index": 6501,
+  "serial": "HGPQWTY5P0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

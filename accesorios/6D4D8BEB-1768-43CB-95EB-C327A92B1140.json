@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "28ac11134018379b7cf9708009a0c4c5201ceeadecda4607e24fe095",
+  "skn": "0ff82ff4f48b0a73a954258bd85bf880865ad0de5f7939b6f21c3940f088dda6",
+  "sks": "5495ee32cb2a79ef9fe3eaa2b150eb7ac986f27563dbf126e6e75d3dc1b39427",
+  "paired_at": "2026-09-11T19:58:16+00:00",
+  "name": "NBE37I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "6D4D8BEB-1768-43CB-95EB-C327A92B1140",
+  "alignment_date": "2026-09-11T19:58:16+00:00",
+  "alignment_index": 1,
+  "serial": "GPMKPNPQ0W",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

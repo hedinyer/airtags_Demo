@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "ba7e10e12d6e4824ff2841371a819e0d51df3b429fb685e4d873b45d",
+  "skn": "d9787355b503df96adde2eba6981b983e71ef8ad0eab1fed5e36108c940f2837",
+  "sks": "2f816262f036665741bf79f78052f6a15cfa90a93476c31533958a04960a4988",
+  "paired_at": "2026-09-05T17:44:48+00:00",
+  "name": "KGC91I",
+  "model": "empty",
+  "identifier": "3F5E48A1-8EDD-41C5-BFD9-77185CC2642A",
+  "alignment_date": "2026-09-05T17:44:48+00:00",
+  "alignment_index": 1,
+  "serial": "JFWQWBH5P0GV",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

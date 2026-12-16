@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "c530da5c3b59fc402e982381c7ba396f13f1d42e05608041dc31f2a9",
+  "skn": "ac9b4af92748162cc53c1988a4f4c4482bce65692b1931024c7eeaa55eda75bf",
+  "sks": "9fbf6aa29a77f9356755dbc30a222b76e40ccaa49aed48fd3c607c6d447dd0b1",
+  "paired_at": "2026-09-01T18:27:12+00:00",
+  "name": "KFK34I",
+  "model": "empty",
+  "identifier": "18F6652D-7A82-4CAE-AA59-89E44B2EDBDA",
+  "alignment_date": "2026-09-01T18:27:12+00:00",
+  "alignment_index": 1,
+  "serial": "JFTQWYW1P0GV",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

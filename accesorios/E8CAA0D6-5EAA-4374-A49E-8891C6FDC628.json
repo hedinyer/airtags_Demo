@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "39c8ddd65ff767b8c058792f0cbf2531fcb3fcc7b0e926c7e477c1a2",
+  "skn": "08358defe75eb9f9133c7f13bace8d9d147341439f6de41af4a261ee0aed9c49",
+  "sks": "b8aa4a9ccc0a384097fa201355bb2582daea8d4a45f3ce3331d9288392eead2b",
+  "paired_at": "2026-09-11T19:53:43+00:00",
+  "name": "NBL88I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "E8CAA0D6-5EAA-4374-A49E-8891C6FDC628",
+  "alignment_date": "2026-09-11T19:53:43+00:00",
+  "alignment_index": 1,
+  "serial": "J7W4M9X6LF",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

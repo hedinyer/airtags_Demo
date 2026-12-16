@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "f1e1a4116c7b4930171640212a5cd017f3a43107f23386363b8e7fd0",
+  "skn": "daaef0b5f70dbe5d2f9e3232dbe0c8490d34b74a2e4b68aa8370f9fa943e9b3a",
+  "sks": "323bb20066907be79836a57cfd31131a1c4bc7de0d78bbaccef100e167de7334",
+  "paired_at": "2026-11-11T18:07:44+00:00",
+  "name": "NTC41I",
+  "model": "empty",
+  "identifier": "F4E5A3B2-1F8E-4893-B462-45595D3AE174",
+  "alignment_date": "2026-11-14T17:00:10+00:00",
+  "alignment_index": 285,
+  "serial": "HGPQNECUP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "d33c749857158bf10e53cf28db7c5f3c3144df6abbfca8858f6f76da",
+  "skn": "3fdbf17395647b401b9e5bd6de1cd2ed3bcd74eee755c799efa13578d3aa1826",
+  "sks": "27a8d0c9cca6728b5cf1c76715591060653600f04af8c1b38be660ef999d4dc5",
+  "paired_at": "2026-10-14T15:20:28+00:00",
+  "name": "NCB93I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "A7FAFE7E-0E6F-4AEE-9C92-6A5F7B7477E9",
+  "alignment_date": "2026-11-11T17:19:10+00:00",
+  "alignment_index": 2697,
+  "serial": "C0VNXT92HR",
+  "emoji": "🛵",
+  "icloud_account": "berabogota@icloud.com",
+  "imported_at": "2026-12-16T14:48:15.272441+00:00",
+  "source": "OpenTagViewer_export_20261216_094744.zip",
+  "first_imported_at": "2026-12-16T14:48:15.272441+00:00"
+}

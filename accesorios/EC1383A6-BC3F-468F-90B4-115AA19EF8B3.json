@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "378dd7d17baeb4fb960a726b4cee4a78aebe6a911862b8c3b7f85fd0",
+  "skn": "d53bdefce38bb3f4d11e1554cae62db34965649a72ffbeb7c7aea91eb564c84b",
+  "sks": "708b880b4b8262d2fef76f2cadd6e19aaa168acf0f3204a19a2376bad610973b",
+  "paired_at": "2026-09-11T19:52:56+00:00",
+  "name": "NBO73I",
+  "model": "empty",
+  "identifier": "EC1383A6-BC3F-468F-90B4-115AA19EF8B3",
+  "alignment_date": "2026-09-11T19:52:56+00:00",
+  "alignment_index": 1,
+  "serial": "HGQQJQW6P0GV",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

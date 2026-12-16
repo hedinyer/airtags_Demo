@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "9c11476e1aecd8c054cfced76cb58ffa0c33d969d3c0ee4c5d4594c6",
+  "skn": "7d65fa29e33e8f5e5722709ff14898f89d4a3d4d41c5294e83241803a10ac479",
+  "sks": "3771e07d391089cbd72acaba5b812d5ca490bbf74fd59082bb923557ddae168c",
+  "paired_at": "2026-08-31T21:35:15+00:00",
+  "name": "KGQ55I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "E7A4A23A-EE18-4596-A2BE-0D0FACA4228A",
+  "alignment_date": "2026-08-31T21:35:15+00:00",
+  "alignment_index": 1,
+  "serial": "GMYX473N29",
+  "emoji": "🛵",
+  "icloud_account": "solucionsoluciones@icloud.com",
+  "imported_at": "2026-12-16T15:25:25.583311+00:00",
+  "source": "OpenTagViewer_export_20261216_102451.zip",
+  "first_imported_at": "2026-12-16T15:25:25.583311+00:00"
+}

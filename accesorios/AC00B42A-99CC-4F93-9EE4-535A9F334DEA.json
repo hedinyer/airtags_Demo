@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "7d71be82941b675faa29c516c9596675e6c8f673f0c79a427c083442",
+  "skn": "9bf8af30042cd03849f4e0bab70bfea0ffad001bec3ff021577052f9c3ea9dd7",
+  "sks": "ec09bd1293d20042e564d1f2837118961dea029a5e6b1d30b947b5f0e26ce752",
+  "paired_at": "2026-12-14T21:57:19+00:00",
+  "name": "QKO79I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "AC00B42A-99CC-4F93-9EE4-535A9F334DEA",
+  "alignment_date": "2026-12-14T21:57:19+00:00",
+  "alignment_index": 1,
+  "serial": "CY37JK6CLK",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

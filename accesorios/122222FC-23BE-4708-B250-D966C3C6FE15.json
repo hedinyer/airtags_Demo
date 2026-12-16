@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "e1d15af53b7b75b6667dd8b4bbd2b3377553b63e688478954234de30",
+  "skn": "c98be8369ff3673ccee597c0a9a4ccd524d9e18f75704b48ff041cfc3fe78196",
+  "sks": "4e0552cda82cbbeedd9a22e291ac645c0776793f906ecce3d4ec475e12281d47",
+  "paired_at": "2026-07-20T17:47:40+00:00",
+  "name": "LTC83I",
+  "model": "empty",
+  "identifier": "122222FC-23BE-4708-B250-D966C3C6FE15",
+  "alignment_date": "2026-09-07T14:57:20+00:00",
+  "alignment_index": 4649,
+  "serial": "HW5QVXPMP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

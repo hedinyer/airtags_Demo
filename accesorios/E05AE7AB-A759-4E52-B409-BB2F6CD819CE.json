@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "3f492b1aa47d2becd98d0656131267aabdabd48449eaec674b93ad70",
+  "skn": "a2fb07b6d0c5e7946a8cb5f6e9ab25c2caadef7d6869c3e5ba73fff67527dc4e",
+  "sks": "dcff67cd4d2aba21e91b1bba8f8eef59f1ea32653fa627836fcea64b4af69e90",
+  "paired_at": "2026-07-01T16:27:20+00:00",
+  "name": "DJX68I",
+  "model": "empty",
+  "identifier": "E05AE7AB-A759-4E52-B409-BB2F6CD819CE",
+  "alignment_date": "2026-09-07T13:36:00+00:00",
+  "alignment_index": 6518,
+  "serial": "HGRQWNZMP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

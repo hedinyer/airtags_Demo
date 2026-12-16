@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "0c673ea679ea035fe375464a9aa0b898f8c56d905c3e67740e93a543",
+  "skn": "e7ff7528f8fdefa4c6fe7e37aaaca06c28521ac1091d2de2a2e0414c5eac1269",
+  "sks": "e7a7081d09cf8f36d6488b7476af4f0b2d97e9bfb2e34414e9a4835e3ef7b77e",
+  "paired_at": "2026-10-14T15:16:23+00:00",
+  "name": "NCC43I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "A84DE594-D20A-41C2-B2F3-4C7B99FE6557",
+  "alignment_date": "2026-11-11T17:30:40+00:00",
+  "alignment_index": 2698,
+  "serial": "LHCF2C97G9",
+  "emoji": "🛵",
+  "icloud_account": "berabogota@icloud.com",
+  "imported_at": "2026-12-16T14:48:15.272441+00:00",
+  "source": "OpenTagViewer_export_20261216_094744.zip",
+  "first_imported_at": "2026-12-16T14:48:15.272441+00:00"
+}

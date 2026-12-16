@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "0d1d9161dbcdb5a0814a96ceb409fbfc36589e0bdab599ad6aee5c1b",
+  "skn": "704dbd6c0b325324a985f2de093a4b098595d4dfe6f69d64b9f9bd4cb189847e",
+  "sks": "48d194664f430e669c88d3f5f06ab35ffb820a2a031cc322dfe281420ba90e98",
+  "paired_at": "2026-08-31T23:36:39+00:00",
+  "name": "OSM48I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "6D7EDB2A-9268-4A79-9105-19402FB015D2",
+  "alignment_date": "2026-08-31T23:36:39+00:00",
+  "alignment_index": 1,
+  "serial": "F09V07CWPR",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

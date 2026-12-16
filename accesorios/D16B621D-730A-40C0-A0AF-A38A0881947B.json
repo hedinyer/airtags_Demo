@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "2a2391a49888a355c96570b923cb2f2808dec229ee307aa311238cc2",
+  "skn": "c137fe222482ff1954999698dec8bdc7a34a04eb52e74707e976939723523793",
+  "sks": "3dda5066779cdc8c1db2c4cd47c2d62ffeb321cb67d72a2e62e58d91a4e117bc",
+  "paired_at": "2026-10-19T20:40:44+00:00",
+  "name": "QHF22I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "D16B621D-730A-40C0-A0AF-A38A0881947B",
+  "alignment_date": "2026-10-19T20:40:44+00:00",
+  "alignment_index": 1,
+  "serial": "C6NFG4TP9V",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

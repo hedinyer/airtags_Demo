@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "52d596d8bef1d06ef7907b719e43a79081e02700dbe07f07acd88963",
+  "skn": "8cdf00c98125945ae7e0690129f8560e98e51c074b7ca381973e8d79a5f0cdbc",
+  "sks": "1a3f6d63b6a6fe3829f268651c10ad9c8219f49027f12901f50b0678d4b83176",
+  "paired_at": "2026-10-19T20:44:27+00:00",
+  "name": "QHF21I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "733C74B1-6A76-483F-A2C6-2A513D48A783",
+  "alignment_date": "2026-10-19T20:44:27+00:00",
+  "alignment_index": 1,
+  "serial": "FNX47C49WN",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "8fdcf70400aa9bd6e54c5c385054319ea3cb8d6931305794d6b0bf8d",
+  "skn": "8619aa95fdfaf451ca891dd4989d4a0bf9bb87c8d97cf45a8c1bc61c5038881f",
+  "sks": "cf306107ecd754912ef65a963f03620d843c104c31ab0ce0fcb8e121c061a7f8",
+  "paired_at": "2026-12-09T18:23:55+00:00",
+  "name": "TGY06I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "F597AABE-FE43-4801-968B-BDB2D57D32DF",
+  "alignment_date": "2026-12-09T18:23:55+00:00",
+  "alignment_index": 1,
+  "serial": "D34W92H374",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "2d065393130a5e40fe418aa61051170f424524392a9045a216767d27",
+  "skn": "4cdb73a8b3471ded34527ec02bfc08bfc76890e640dbadfe9ef48b68fcd42a53",
+  "sks": "c4a4d6d48c9233581b2efb09889b5b934b2fe34f45b41f1296e0b4a1eab046c5",
+  "paired_at": "2026-08-31T23:29:13+00:00",
+  "name": "Ocm61i",
+  "model": "empty",
+  "identifier": "EED67A00-E5A5-4A8F-8A48-1EDE24690E9E",
+  "alignment_date": "2026-08-31T23:29:13+00:00",
+  "alignment_index": 1,
+  "serial": "JFTQVVTFP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beracalle80@gmail.com",
+  "imported_at": "2026-12-16T13:34:54.919256+00:00",
+  "source": "opentagviewer_export_20261216_083330",
+  "first_imported_at": "2026-12-16T13:34:54.919256+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "3b7f9d975f12b707a6634d12d14bf8639808cd337ceb337de6846d13",
+  "skn": "f0768673dc195adec292e290f0cf00d56648cb17a13755920f224a9d46b27cb3",
+  "sks": "147f1a1e5d90e096dc41377237b90d4303b8a6d1182a7b19fe9219fc08c08ce7",
+  "paired_at": "2026-11-18T02:31:31+00:00",
+  "name": "QKJ45I",
+  "model": "empty",
+  "identifier": "1D03391F-1A01-446A-8FBB-FAE98C756240",
+  "alignment_date": "2026-11-18T02:31:31+00:00",
+  "alignment_index": 1,
+  "serial": "HGHNDPTQP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

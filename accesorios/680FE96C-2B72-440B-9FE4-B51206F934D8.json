@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "606bc853bf304f8ff02ff26b1347b01412c35dd73c656164b39aa1e9",
+  "skn": "3466951569df66b9679137f354fa469790ff86a644775d1e2bf7956a9fe475f9",
+  "sks": "c563c0c919b4d9089299c22d3ab8a0f8c0bee4a3d30f61a8830358ac9d57ad12",
+  "paired_at": "2026-07-09T16:16:52+00:00",
+  "name": "DKB10I",
+  "model": "empty",
+  "identifier": "680FE96C-2B72-440B-9FE4-B51206F934D8",
+  "alignment_date": "2026-09-07T15:17:40+00:00",
+  "alignment_index": 5709,
+  "serial": "HGQQWGLAP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beragirardot@icloud.com",
+  "imported_at": "2026-12-16T16:24:29.014255+00:00",
+  "source": "OpenTagViewer_export_20261216_112333.zip",
+  "first_imported_at": "2026-12-16T16:24:29.014255+00:00"
+}

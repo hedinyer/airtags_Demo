@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "61296b73dabb1e1fb8d1a2471c700dde3a51064c9db4f0b6f92d483b",
+  "skn": "bec04a31aa5474961cd834ebe7b5b9b8aa72db4e78754858709e9683a8e82b70",
+  "sks": "032ee4884d8fd4e8939d3d540ab0980c2f6295b3e97cc4bbe33812f8985c6894",
+  "paired_at": "2026-11-24T14:32:28+00:00",
+  "name": "MDG83H",
+  "model": "empty",
+  "identifier": "F3BD2843-2E5A-4716-8861-5F9578500BE4",
+  "alignment_date": "2026-11-24T14:32:28+00:00",
+  "alignment_index": 1,
+  "serial": "HGGQTLAQP0GV",
+  "emoji": "🛵",
+  "icloud_account": "beraberabera009@icloud.com",
+  "imported_at": "2026-12-16T13:53:32.164217+00:00",
+  "source": "OpenTagViewer_export_20261216_085252.zip",
+  "first_imported_at": "2026-12-16T13:53:32.164217+00:00"
+}

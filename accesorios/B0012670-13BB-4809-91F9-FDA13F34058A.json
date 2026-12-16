@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "18b145541f7faa93742d27b8b6dacd71a2f918a8556e013b6564f0c2",
+  "skn": "7849fcf287de8bf52a80ef368a165f0a84782c789fdfa84adc8f859ddde18f27",
+  "sks": "d8a8e965cade31fb56aace89b326c1e7206f755cf13708f109e4030eeafac0d1",
+  "paired_at": "2026-10-19T16:20:31+00:00",
+  "name": "NCE40I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "B0012670-13BB-4809-91F9-FDA13F34058A",
+  "alignment_date": "2026-11-05T08:55:10+00:00",
+  "alignment_index": 1602,
+  "serial": "KQMQFQ32J1",
+  "emoji": "🛵",
+  "icloud_account": "berabogota@icloud.com",
+  "imported_at": "2026-12-16T14:48:15.272441+00:00",
+  "source": "OpenTagViewer_export_20261216_094744.zip",
+  "first_imported_at": "2026-12-16T14:48:15.272441+00:00"
+}
