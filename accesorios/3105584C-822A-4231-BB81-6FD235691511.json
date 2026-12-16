@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "d7e2d91ce0aa69ede949ecbf497bc6ef0b1903fbf4be47268a2a87fd",
+  "skn": "679c2b618e07a4d7af071897153f790e74339abec7497d5aa6d2bcf2485f8706",
+  "sks": "2b87ea8d5832af01ec534953a6d552577e0d224227b731c7691e173d3f6d3f0f",
+  "paired_at": "2026-09-14T21:33:34+00:00",
+  "name": "NBM19l",
+  "model": "empty",
+  "identifier": "3105584C-822A-4231-BB81-6FD235691511",
+  "alignment_date": "2026-11-30T16:01:10+00:00",
+  "alignment_index": 7371,
+  "serial": "HGRQLRWVP0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

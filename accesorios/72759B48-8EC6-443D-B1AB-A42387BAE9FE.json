@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "446db9cc8e918771c6b3621a4dcf2cc32b821cae045be2515ee8fd7e",
+  "skn": "5a9a439331c0534f6ba27de448bfd85a1f20788448c2e200b24a7c0e898d9165",
+  "sks": "331cf3da06cff87b2cfe34aa1dab9cf4c767e99ce324b1c118748cb7b5acaefc",
+  "paired_at": "2026-09-14T21:06:06+00:00",
+  "name": "NBM36l",
+  "model": "AirTag (2nd generation)",
+  "identifier": "72759B48-8EC6-443D-B1AB-A42387BAE9FE",
+  "alignment_date": "2026-11-30T16:00:50+00:00",
+  "alignment_index": 7370,
+  "serial": "JKTPC7MN74",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "459bb6858a1431a3deec3cf79f6599a535316f7386896da8c994b8fa",
+  "skn": "34136a18215d710e16925a0dcbb1b2e3b43ea81a8f58448889449bf8e85d5876",
+  "sks": "428c54efbae626f99038eb82154c47df7dc5659cbc9b29539eee8a1e33569a41",
+  "paired_at": "2026-10-01T17:32:06+00:00",
+  "name": "NCP51I",
+  "model": "empty",
+  "identifier": "CEED9016-148F-46AD-AC28-731B3D7990A2",
+  "alignment_date": "2026-11-30T16:10:40+00:00",
+  "alignment_index": 5755,
+  "serial": "HGMQNXZRP0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

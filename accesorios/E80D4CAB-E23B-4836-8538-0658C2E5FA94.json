@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "a060a675ee4852456a63e97630f64626bde3f19d2e83b7f709c7d61e",
+  "skn": "ee99d204910248a3fbc577df217587768721471b3a80a35c6d5ff6f24e78fdb7",
+  "sks": "082509169d65b081e9905271a7a3a163d1fbb292eb78b484c7c1f0c8fa0ee100",
+  "paired_at": "2026-09-14T21:31:53+00:00",
+  "name": "NBM39I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "E80D4CAB-E23B-4836-8538-0658C2E5FA94",
+  "alignment_date": "2026-11-30T16:09:10+00:00",
+  "alignment_index": 7369,
+  "serial": "GKHK73DHG9",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

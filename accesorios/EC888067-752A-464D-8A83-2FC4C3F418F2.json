@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "c50469ff7e613fd7efc8bdb9a65c377b9597d3fa274a45ff3b26e1a6",
+  "skn": "4844d20d4986748585d987cbc1b6f9448098ddb1252181c640d56b3a02dc5c8a",
+  "sks": "fd29dd50499dd3cb52249f9b0b23d1f797860572606f06e3e81f65f22bb07a94",
+  "paired_at": "2026-10-01T18:38:12+00:00",
+  "name": "NCP45I",
+  "model": "AirTag (2nd generation)",
+  "identifier": "EC888067-752A-464D-8A83-2FC4C3F418F2",
+  "alignment_date": "2026-11-30T16:01:20+00:00",
+  "alignment_index": 5751,
+  "serial": "C6CQ6V60GJ",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

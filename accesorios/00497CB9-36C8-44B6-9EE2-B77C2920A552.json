@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "3cc068f17ac210125949fd6117c3cb54f2c423d46fb9f88a822df269",
+  "skn": "ceaf0e30131f12f60c7636072943ca3faeda91725ff89e78f16ad2aac8103d09",
+  "sks": "958f5b561f47b8127b60d839bf4f15f83b39651cb60e31897a2b12da0f777a4a",
+  "paired_at": "2026-10-01T18:45:09+00:00",
+  "name": "NCP42I",
+  "model": "empty",
+  "identifier": "00497CB9-36C8-44B6-9EE2-B77C2920A552",
+  "alignment_date": "2026-11-12T20:29:40+00:00",
+  "alignment_index": 4040,
+  "serial": "HGRPR6UMP0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "d5a808f638b634e988654faf85bab62e5e9798c4a83304dca4b62261",
+  "skn": "f79372e308957a9d5b0c8706f3394da37647744f9440b128cfe6f05bf5c41760",
+  "sks": "9dac158b168584f95819eef2c8ea7b02df216f9f729d20d19b8bb52b2b350846",
+  "paired_at": "2026-09-23T17:51:15+00:00",
+  "name": "NCJ33I",
+  "model": "empty",
+  "identifier": "3DCD9E71-8720-4431-920A-FFC912190E6D",
+  "alignment_date": "2026-11-30T16:00:40+00:00",
+  "alignment_index": 6522,
+  "serial": "HGPPXAJ3P0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

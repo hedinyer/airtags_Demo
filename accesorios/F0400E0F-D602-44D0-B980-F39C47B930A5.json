@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "777a90f560b81a637e97f2708969fdc12f664b5c593770ff0ae81a43",
+  "skn": "659159a173ebc3137c88c48bb39479d9a010ec3b211a7f9f52f10e97f1bf9fe1",
+  "sks": "60f1827b12fe73316813fd7c29cc60a3dbbf2e340e145e12ee6a7f10234e70c3",
+  "paired_at": "2026-09-14T21:34:45+00:00",
+  "name": "NBM20l",
+  "model": "AirTag (2nd generation)",
+  "identifier": "F0400E0F-D602-44D0-B980-F39C47B930A5",
+  "alignment_date": "2026-11-12T20:18:40+00:00",
+  "alignment_index": 5660,
+  "serial": "MM4JPFM2RP",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "f6e53f6c95f9d3b896e2c6c452d69c69bed53f7d25e0b633be5be9a8",
+  "skn": "059498c9e876b5eff6d49c5ae0ac441cf831df81981bb8cdeb02dcd6732147e3",
+  "sks": "fae27dc45f7f12bd285b5c1f5f4c1e05cc95c9314444b9ba62327bed2ad5c1ae",
+  "paired_at": "2026-09-14T21:24:51+00:00",
+  "name": "NBM38l",
+  "model": "empty",
+  "identifier": "DFAB0FF9-62FD-4156-AA38-9F5ABE13291E",
+  "alignment_date": "2026-11-30T16:03:40+00:00",
+  "alignment_index": 7372,
+  "serial": "HGMQ26G2P0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

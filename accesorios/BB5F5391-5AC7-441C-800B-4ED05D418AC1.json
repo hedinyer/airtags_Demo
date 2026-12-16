@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "f0a62238bbc07639cc9c0652ebe1512aeca275aa78b0b09867ce6d8f",
+  "skn": "c860b90931c53877913afc43602e445137a6fd89f79cb904cccd4198e6d2b844",
+  "sks": "b0f35c5628ffb822a04b37cafb48b52c52c176ce43622bcf58a050edcf850665",
+  "paired_at": "2026-10-01T18:43:53+00:00",
+  "name": "NCP44I",
+  "model": "empty",
+  "identifier": "BB5F5391-5AC7-441C-800B-4ED05D418AC1",
+  "alignment_date": "2026-11-30T10:47:20+00:00",
+  "alignment_index": 5730,
+  "serial": "HW5QKKQJP0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}

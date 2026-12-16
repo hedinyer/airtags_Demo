@@ -1,0 +1,18 @@
+{
+  "type": "accessory",
+  "master_key": "b4c506decdb8a0e6c47f0006a5a4245ac484ba1f35b46712b90cea83",
+  "skn": "8cf28ed22b333afe377cdd1debf447d0f3362c2f06d8761c598537abc9cb0bf2",
+  "sks": "6867ece64327833ae66a2349f00562696fb6bf010bb90d3bd8d3c5e4caa1c7d2",
+  "paired_at": "2026-10-01T18:56:44+00:00",
+  "name": "QJL87I",
+  "model": "empty",
+  "identifier": "574AE900-F4C9-47F8-A19B-03125833FFBD",
+  "alignment_date": "2026-11-07T00:46:40+00:00",
+  "alignment_index": 3407,
+  "serial": "HGMQNYL6P0GV",
+  "emoji": "🛵",
+  "icloud_account": "berachia@icloud.com",
+  "imported_at": "2026-12-16T17:32:18.932894+00:00",
+  "source": "OpenTagViewer_export_20261216_123142.zip",
+  "first_imported_at": "2026-12-16T17:32:18.932894+00:00"
+}
